@@ -1,0 +1,54 @@
+:root {
+    --rojo-medico: #d32f2f;
+    --azul-institucional: #0d47a1;
+    --blanco: #ffffff;
+    --gris-claro: #f8f9fa;
+}
+
+body {
+    font-family: 'Helvetica', Arial, sans-serif;
+    background-color: var(--gris-claro);
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: var(--blanco);
+    border-bottom: 3px solid var(--rojo-medico);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logos-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logos-box img {
+    height: 55px; /* Ajusta según el tamaño de tus logos */
+    object-fit: contain;
+}
+
+.header-text {
+    text-align: right;
+}
+
+.header-text h2 {
+    margin: 0;
+    color: var(--azul-institucional);
+    font-size: 1.1rem;
+}
+
+.chat-wrapper {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+}
